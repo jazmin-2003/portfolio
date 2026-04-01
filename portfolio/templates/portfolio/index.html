@@ -1,0 +1,484 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasmin Pableo | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'portfolio/css/style.css' %}">
+</head>
+<body>
+
+<!-- ─── NAVBAR ─── -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="#home" class="nav-logo">
+            <span class="logo-jp">JP</span>
+            <span class="logo-text">Jasmin Pableo</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#certifications" class="nav-link">Certifications</a></li>
+            <li><a href="#hobbies" class="nav-link">Hobbies</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- ─── HERO ─── -->
+<section class="hero" id="home">
+    <div class="hero-bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+    </div>
+    <div class="hero-container">
+        <div class="hero-content" data-aos="fade-right">
+            <div class="hero-badge">
+                <i class="fas fa-graduation-cap"></i> CS Student — NORSU
+            </div>
+            <h1 class="hero-title">
+                Hi, I'm <span class="gradient-text">Jazmin</span><br>
+                <span class="hero-subtitle-line">Pableo</span>
+            </h1>
+            <p class="hero-description">
+                A passionate Computer Science student at Negros Oriental State University,
+                building my future one line of Python at a time. 🌸
+            </p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">
+                    <i class="fas fa-envelope"></i> Get In Touch
+                </a>
+                <a href="#about" class="btn btn-outline">
+                    <i class="fas fa-user"></i> About Me
+                </a>
+            </div>
+            <div class="hero-socials">
+                <a href="mailto:jazminpableo@gmail.com" class="social-icon" title="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="#" class="social-icon" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="social-icon" title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+        </div>
+        <div class="hero-image-wrap" data-aos="fade-left">
+            <div class="hero-img-container">
+                <div class="img-ring ring-1"></div>
+                <div class="img-ring ring-2"></div>
+                <img src="{% static 'portfolio/images/profile.jpeg' %}" alt="Jasmin Pableo" class="hero-img">
+                <div class="img-badge img-badge-1">
+                    <i class="fab fa-python"></i> Python Dev
+                </div>
+                <div class="img-badge img-badge-2">
+                    <i class="fas fa-star"></i> NORSU
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="scroll-down">
+        <a href="#about"><i class="fas fa-chevron-down"></i></a>
+    </div>
+</section>
+
+<!-- ─── ABOUT ─── -->
+<section class="about section" id="about">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Who I Am</span>
+            <h2 class="section-title">About Me</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="about-grid">
+            <div class="about-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="about-card-icon">
+                    <i class="fas fa-university"></i>
+                </div>
+                <h3>Education</h3>
+                <p>Currently enrolled at <strong>Negros Oriental State University (NORSU)</strong>, pursuing a degree in Computer Science with a focus on software development.</p>
+            </div>
+            <div class="about-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="about-card-icon">
+                    <i class="fab fa-python"></i>
+                </div>
+                <h3>Coding</h3>
+                <p>Hands-on experience with <strong>Python programming</strong>, from fundamentals to web development using Django framework. Always eager to learn new technologies.</p>
+            </div>
+            <div class="about-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="about-card-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3>Passion</h3>
+                <p>Driven by curiosity and creativity. I combine my <strong>love for the arts</strong> — drawing, painting, singing, and dancing — with my passion for technology.</p>
+            </div>
+        </div>
+        <div class="about-stats" data-aos="fade-up" data-aos-delay="400">
+            <div class="stat-item">
+                <span class="stat-number" data-count="2">0</span>+
+                <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-count="1">0</span>+
+                <span class="stat-label">Years Coding</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-count="4">0</span>
+                <span class="stat-label">Hobbies</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-count="100">0</span>%
+                <span class="stat-label">Dedication</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─── SKILLS ─── -->
+<section class="skills section" id="skills">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">What I Know</span>
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
+                <div class="skill-icon python">
+                    <i class="fab fa-python"></i>
+                </div>
+                <h4>Python</h4>
+                <div class="skill-bar-wrap">
+                    <div class="skill-bar" data-width="80">
+                        <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">80%</span>
+                </div>
+            </div>
+            <div class="skill-card" data-aos="zoom-in" data-aos-delay="150">
+                <div class="skill-icon django">
+                    <i class="fas fa-dragon"></i>
+                </div>
+                <h4>Django</h4>
+                <div class="skill-bar-wrap">
+                    <div class="skill-bar" data-width="65">
+                        <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">65%</span>
+                </div>
+            </div>
+            <div class="skill-card" data-aos="zoom-in" data-aos-delay="200">
+                <div class="skill-icon html">
+                    <i class="fab fa-html5"></i>
+                </div>
+                <h4>HTML5</h4>
+                <div class="skill-bar-wrap">
+                    <div class="skill-bar" data-width="75">
+                        <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">75%</span>
+                </div>
+            </div>
+            <div class="skill-card" data-aos="zoom-in" data-aos-delay="250">
+                <div class="skill-icon css">
+                    <i class="fab fa-css3-alt"></i>
+                </div>
+                <h4>CSS3</h4>
+                <div class="skill-bar-wrap">
+                    <div class="skill-bar" data-width="70">
+                        <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">70%</span>
+                </div>
+            </div>
+            <div class="skill-card" data-aos="zoom-in" data-aos-delay="300">
+                <div class="skill-icon js">
+                    <i class="fab fa-js-square"></i>
+                </div>
+                <h4>JavaScript</h4>
+                <div class="skill-bar-wrap">
+                    <div class="skill-bar" data-width="55">
+                        <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">55%</span>
+                </div>
+            </div>
+            <div class="skill-card" data-aos="zoom-in" data-aos-delay="350">
+                <div class="skill-icon git">
+                    <i class="fab fa-git-alt"></i>
+                </div>
+                <h4>Git</h4>
+                <div class="skill-bar-wrap">
+                    <div class="skill-bar" data-width="60">
+                        <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">60%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─── CERTIFICATIONS ─── -->
+<section class="certifications section" id="certifications">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Achievements</span>
+            <h2 class="section-title">Certifications & Training</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="cert-grid">
+            <!-- Certificate Card 1 -->
+            <div class="cert-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="cert-header">
+                    <div class="cert-logo">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <div class="cert-badge-wrap">
+                        <span class="cert-status completed">✓ Completed</span>
+                    </div>
+                </div>
+                <div class="cert-body">
+                    <span class="cert-provider">GeeksforGeeks × NationSkillUp</span>
+                    <h3 class="cert-title">Python Skill Up</h3>
+                    <p class="cert-desc">Successfully completed the Python Skill Up program covering core Python concepts, data structures, and problem-solving techniques.</p>
+                    <div class="cert-tags">
+                        <span class="cert-tag">Python</span>
+                        <span class="cert-tag">OOP</span>
+                        <span class="cert-tag">Data Structures</span>
+                    </div>
+                </div>
+                <div class="cert-footer">
+                    <span><i class="fas fa-award"></i> Certified by Sandeep Jain, CEO GeeksforGeeks</span>
+                </div>
+            </div>
+
+            <!-- Certificate Card 2 — Image -->
+            <div class="cert-card cert-img-card" data-aos="fade-up" data-aos-delay="150">
+                <div class="cert-img-wrap">
+                    <img src="{% static 'portfolio/images/certificate.jpeg' %}" alt="Python Skill Up Certificate" class="cert-img">
+                    <div class="cert-img-overlay">
+                        <span><i class="fas fa-eye"></i> View Certificate</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certificate Card 3 -->
+            <div class="cert-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="cert-header">
+                    <div class="cert-logo django-logo">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="cert-badge-wrap">
+                        <span class="cert-status completed">✓ Completed</span>
+                    </div>
+                </div>
+                <div class="cert-body">
+                    <span class="cert-provider">Online Learning</span>
+                    <h3 class="cert-title">Python Fundamentals</h3>
+                    <p class="cert-desc">Completed a comprehensive Python fundamentals online course covering variables, control flow, functions, modules, and file handling.</p>
+                    <div class="cert-tags">
+                        <span class="cert-tag">Python Basics</span>
+                        <span class="cert-tag">Functions</span>
+                        <span class="cert-tag">Modules</span>
+                    </div>
+                </div>
+                <div class="cert-footer">
+                    <span><i class="fas fa-laptop-code"></i> Online Course · Self-paced</span>
+                </div>
+            </div>
+
+            <!-- Certificate Card 4 -->
+            <div class="cert-card" data-aos="fade-up" data-aos-delay="250">
+                <div class="cert-header">
+                    <div class="cert-logo web-logo">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <div class="cert-badge-wrap">
+                        <span class="cert-status in-progress">📚 Training</span>
+                    </div>
+                </div>
+                <div class="cert-body">
+                    <span class="cert-provider">Web Dev Tutorials</span>
+                    <h3 class="cert-title">Django Basics & Web Development</h3>
+                    <p class="cert-desc">Training in Django web framework fundamentals including models, views, templates, URL routing, forms, and database management.</p>
+                    <div class="cert-tags">
+                        <span class="cert-tag">Django</span>
+                        <span class="cert-tag">MVT</span>
+                        <span class="cert-tag">Web Dev</span>
+                    </div>
+                </div>
+                <div class="cert-footer">
+                    <span><i class="fas fa-play-circle"></i> Video Tutorials · In Progress</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─── HOBBIES ─── -->
+<section class="hobbies section" id="hobbies">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Beyond Code</span>
+            <h2 class="section-title">Hobbies & Interests</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="hobbies-grid">
+            <div class="hobby-card" data-aos="flip-left" data-aos-delay="100">
+                <div class="hobby-icon drawing">
+                    <i class="fas fa-pencil-alt"></i>
+                </div>
+                <h4>Drawing</h4>
+                <p>Bringing ideas to life through sketches and illustrations — from portraits to digital art.</p>
+            </div>
+            <div class="hobby-card" data-aos="flip-left" data-aos-delay="200">
+                <div class="hobby-icon painting">
+                    <i class="fas fa-paint-brush"></i>
+                </div>
+                <h4>Painting</h4>
+                <p>Expressing emotions and stories through colors on canvas — watercolor and acrylic are favorites.</p>
+            </div>
+            <div class="hobby-card" data-aos="flip-left" data-aos-delay="300">
+                <div class="hobby-icon singing">
+                    <i class="fas fa-microphone-alt"></i>
+                </div>
+                <h4>Singing</h4>
+                <p>Finding joy in music, from hum-worthy ballads to upbeat OPM songs that lift the spirit.</p>
+            </div>
+            <div class="hobby-card" data-aos="flip-left" data-aos-delay="400">
+                <div class="hobby-icon dancing">
+                    <i class="fas fa-music"></i>
+                </div>
+                <h4>Dancing</h4>
+                <p>Moving to the beat — whether it's contemporary, folk, or just freestyle fun with friends.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─── CONTACT ─── -->
+<section class="contact section" id="contact">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Let's Talk</span>
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="title-underline"></div>
+            <p class="section-desc">Have a project in mind or just want to say hello? I'd love to hear from you! 💌</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info" data-aos="fade-right">
+                <div class="info-card">
+                    <div class="info-icon email-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <h4>Email Me</h4>
+                        <a href="mailto:jazminpableo@gmail.com">jazminpableo@gmail.com</a>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon loc-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div>
+                        <h4>Location</h4>
+                        <span>Negros Oriental, Philippines 🇵🇭</span>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon school-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div>
+                        <h4>University</h4>
+                        <span>Negros Oriental State University</span>
+                    </div>
+                </div>
+                <div class="contact-socials">
+                    <a href="mailto:jazminpableo@gmail.com" class="cs-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="#" class="cs-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" class="cs-link">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="cs-link">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-wrap" data-aos="fade-left">
+                <form id="contactForm" class="contact-form">
+                    {% csrf_token %}
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="id_name">Full Name</label>
+                            {{ form.name }}
+                            <span class="field-error" id="err_name"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="id_email">Email Address</label>
+                            {{ form.email }}
+                            <span class="field-error" id="err_email"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="id_subject">Subject</label>
+                        {{ form.subject }}
+                        <span class="field-error" id="err_subject"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="id_message">Message</label>
+                        {{ form.message }}
+                        <span class="field-error" id="err_message"></span>
+                    </div>
+                    <div id="formAlert" class="form-alert" style="display:none;"></div>
+                    <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                        <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+                        <span class="btn-loading" style="display:none;"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <span class="logo-jp">JP</span>
+            <span>Jasmin Pableo</span>
+        </div>
+        <p class="footer-text">
+            Crafted with <i class="fas fa-heart" style="color:#f472b6;"></i> and Python · NORSU CS Student
+        </p>
+        <p class="footer-copy">© 2026 Jazmin Pableo. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- Back to Top -->
+<button class="back-to-top" id="backToTop" title="Back to top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<script src="{% static 'portfolio/js/main.js' %}"></script>
+</body>
+</html>
